@@ -68,6 +68,8 @@ h3 { font-size: 1.2rem; margin: 1.5rem 0 .5rem; }
 /* Official Google Play badge (Google's file has a transparent margin of about 12 px at this size: trimmed so the black badge lines up with the 52 px buttons). */
 .play-badge { display: inline-flex; border-radius: 10px; }
 .play-badge img { display: block; width: 200px; height: 77px; margin: -12px; }
+/* Google's German badge ("Jetzt bei Google Play") has almost no margin. */
+.play-badge.de img { width: 163px; height: 63px; margin: -5px -1px; }
 .play-badge:focus-visible { outline: 3px solid #111; outline-offset: 2px; }
 
 .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; counter-reset: step; }
