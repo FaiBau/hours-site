@@ -66,17 +66,18 @@ h3 { font-size: 1.2rem; margin: 1.5rem 0 .5rem; }
 .hero .btn { background: #fff; }
 .btns { display: flex; flex-wrap: wrap; gap: .75rem; }
 /* Hero top row: logo on the left, the two app links stacked on the right (owner, 10 Dec 2026).
-   The two links are 200 px wide; on screens too narrow for both columns they move under the logo. */
-.hero-top { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; margin: 0 0 1.75rem; }
-.hero-top .logo { margin: 0; }
-.btns.stack { flex-direction: column; width: 200px; gap: .75rem; }
-.btns.stack .btn { width: 100%; min-height: 52px; padding: .5rem 1rem; text-align: center; line-height: 1.25; }
-/* Official Google Play badges. Google's files have a transparent margin: trimmed so the black badge is exactly 200 px wide. */
-.play-badge { display: inline-flex; border-radius: 10px; }
-.play-badge img { display: block; width: 226px; height: 87px; margin: -13px; }
-.play-badge.de img { width: 202px; height: 78px; margin: -7px -1px; }
+   It never wraps: on narrow phones the logo and the links shrink together, in pixels, so a larger
+   phone font size cannot push the links under the logo. */
+.hero-top { display: flex; flex-wrap: nowrap; align-items: center; gap: 16px; margin: 0 0 1.75rem; }
+.hero-top .logo { flex: 0 1 160px; width: 160px; min-width: 72px; height: auto; aspect-ratio: 1; border-radius: 20%; margin: 0; }
+.btns.stack { flex: 0 1 200px; min-width: 0; flex-direction: column; flex-wrap: nowrap; gap: 10px; }
+.btns.stack .btn { width: 100%; min-height: 48px; padding: 6px 10px; text-align: center; line-height: 1.2; font-size: clamp(14px, 4vw, 16px); }
+/* Official Google Play badges, as wide as the column. Google's files have a transparent margin; the
+   percentages trim it (percent margins count from the width), so the black badge fills the column. */
+.play-badge { display: block; width: 100%; border-radius: 8px; }
+.play-badge img { display: block; width: 113%; height: auto; margin: -6.5%; }
+.play-badge.de img { width: 101%; margin: -3.5% -.5%; }
 .play-badge:focus-visible { outline: 3px solid #111; outline-offset: 2px; }
-@media (max-width: 30rem) { .hero .logo { width: 120px; height: 120px; border-radius: 24px; } .hero-top { gap: 1rem; } }
 
 .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; counter-reset: step; }
 .steps li { counter-increment: step; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1.25rem 1.25rem 4.25rem; position: relative; }
