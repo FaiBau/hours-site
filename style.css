@@ -103,3 +103,10 @@ footer.site a { display: inline-block; padding: .6rem 0; min-height: 48px; }
 .legal dt { font-weight: 700; margin-top: .9rem; }
 .legal dd { margin: 0; }
 @media (min-width: 40rem) { .legal dl { grid-template-columns: 14rem 1fr; } .legal dt { margin-top: 0; } }
+
+/* TikTok embed under "A kind community" (14 Dec 2026). Nothing loads from TikTok until the visitor taps the button. */
+.tiktok { margin-top: 1.5rem; }
+.tiktok [hidden] { display: none; }
+.tiktok .btn { margin: .5rem 0; cursor: pointer; font: inherit; font-weight: 700; }
+.tiktok-frame { margin-top: 1rem; }
+.tiktok-frame blockquote { margin: 0 auto; }
