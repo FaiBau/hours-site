@@ -6,6 +6,10 @@
   listings; Trusted = 3 vouches or 5 references + 90 days; legacy_import_enabled true).
   German version: de/faq.html. Updated 2026-12-05: Google Play and the web app (app.hours.berlin) are live,
   so the app answers link to them; push answer matches the Inbox card (mobile/src/locales/en.json).
+  Updated 2026-12-19 (owner: "the FAQ is out of date"): matching platform, accept any offer without offering
+  first, the flow 1 Offer or 2 Accept -> 3 HourDeal -> 4 Meet, confirm, reference (as on the home page), Trusted =
+  3 vouches or good references from 15 people (trusted_min_references 15 since 13 Dec), the old website is
+  closed, app languages (en, de, ar, tr) and languages on Discover. Checked against the live settings.
 -->
 <html lang="en">
 <head>
@@ -50,39 +54,40 @@
 <h2 id="about">About Hours</h2>
 
 <h3>What is Hours?</h3>
-<p>Hours is the skill-offering platform, at home in Berlin, and everywhere else. Members offer what they are good at (tightening a door handle, sewing a button, guitar re-stringing and much more) and share it in hours. One hour of help is worth one hour, whoever you are.</p>
+<p>Hours is the skill-offering platform, at home in Berlin, and everywhere else. It is a matching platform for offering skills: members offer what they are good at (tightening a door handle, sewing a button, guitar re-stringing and much more) and share it in hours. One hour of help is worth one hour, whoever you are.</p>
 
 <h3>Who is Hours for?</h3>
-<p>For everyone aged 18 or over. Early members live in Berlin, and you are welcome wherever you are. You don't have to be an expert: everyone is good at something, and every skill counts. You can also meet online.</p>
+<p>For grown-ups everywhere who have a skill to offer (you must be 18 or over). Hours started in Berlin, and now it is open in every city on the planet. You don't have to be an expert: everyone is good at something, and every skill counts. You can also meet online.</p>
 
 <h3>What does it cost?</h3>
 <p>Nothing. Hours is free to join and free to use. Members decide later how to keep the costs running, through polls in the app itself.</p>
 
-<h3>Who runs Hours?</h3>
-<p>Hours is run by FaiBau UG (haftungsbeschränkt), Berlin. It started in February 2024; the app is the new home of the community. Details are in the <a href="imprint.html">imprint</a>.</p>
+<h3>Which company is behind Hours?</h3>
+<p>Hours is run by FaiBau UG (haftungsbeschränkt), Berlin. It started in February 2024 as a website; since December 2026 Hours lives in the app. Details are in the <a href="imprint.html">imprint</a>.</p>
 
 <h2 id="hours">How hours work</h2>
 
-<h3>How do I earn and use hours?</h3>
+<h3>How do I give and get hours?</h3>
 <p>You offer an hour, you accept an hour. When you help someone for an hour, one hour goes to you. When someone helps you for an hour, one hour goes to them. Your balance and your history are always visible to you in the app.</p>
 
 <h3>How long is an HourDeal?</h3>
 <p>Always in whole hours: 1, 2 or 3 hours. You agree on the hours together before you meet.</p>
 
 <h3>Do I need hours before someone can help me?</h3>
-<p>No. Everyone starts at zero, and your balance may go a little below zero, so you can accept help first and give back later. There is a limit in both directions, so that giving and getting stay in balance. The limit grows as your trust grows.</p>
+<p>No. You can accept any offer you like right away: you don't have to offer anything first. Everyone starts at zero, and your balance may go a little below zero, so you can accept help first and offer later. There is a limit in both directions, so that giving and getting stay in balance. The limit grows as your trust grows.</p>
 
 <h3>How does it work, step by step?</h3>
+<p>Start either way: offer an hour, or accept an offer. Both ways lead to an HourDeal.</p>
 <ol>
-  <li><strong>Offer:</strong> share what you are good at. Pick an idea or write your own.</li>
-  <li><strong>Accept:</strong> find an offer you like on Discover and accept it.</li>
-  <li><strong>HourDeal:</strong> agree on the hours, a time and a place, and chat in the app. When you have met, you both confirm and the hours move.</li>
-  <li><strong>Reference:</strong> afterwards you can both write a short reference. References build trust in the community.</li>
+  <li><strong>Offer an hour:</strong> share what you are good at. Pick an idea or write your own. <em>Or:</em></li>
+  <li><strong>Accept an offer:</strong> find an offer you like on Discover and accept it, right now.</li>
+  <li><strong>HourDeal:</strong> choose 1, 2 or 3 hours, a time and a place, and chat in the app.</li>
+  <li><strong>Meet, confirm and leave a reference:</strong> when you have met, you both confirm the hours and they move. Then you can both write a few kind words about each other. References build trust in the community.</li>
 </ol>
 <p>If only one of you confirms, the other is reminded. After 7 days the one confirmation counts, and the HourDeal is completed.</p>
 
 <h3>Is Hours a job or a service with a contract?</h3>
-<p>No. An HourDeal is an agreement between the two members. FaiBau UG (haftungsbeschränkt) provides the app and is not a party to it. Help that needs a professional licence (for example medical, legal or tax advice, or electrical work) does not belong on Hours. Hours is also not a dating service, not counselling or therapy, and not care or nursing. More in the <a href="terms.html">terms of use</a>.</p>
+<p>No. Hours is a matching platform for offering skills. An HourDeal is an agreement between the two members. FaiBau UG (haftungsbeschränkt) provides the app and is not a party to it. Help that needs a professional licence (for example medical, legal or tax advice, or electrical work) does not belong on Hours. Hours is also not a dating service, not counselling or therapy, and not care or nursing. More in the <a href="terms.html">terms of use</a>.</p>
 
 <h2 id="safety">Safety</h2>
 
@@ -110,9 +115,9 @@
 <h3>What are Newcomer, Hourer and Trusted?</h3>
 <p>Trust grows step by step. Everyone starts as a <strong>Newcomer</strong>.</p>
 <ul>
-  <li><strong>Newcomer:</strong> you can offer, accept and agree on HourDeals, with a smaller hours limit. Your own offers are checked before they go live.</li>
+  <li><strong>Newcomer:</strong> you can accept any offer right away, make your own offers and agree on HourDeals, with a smaller hours limit. Your own offers are checked before they go live.</li>
   <li><strong>Hourer:</strong> once your account is 14 days old and you have good references from 5 different people, or from 3 different people plus a vouch from a Trusted member. A good reference has 4 or 5 stars; several from the same person count once. Your hours limit is higher. Your first 3 offers or requests as an Hourer are checked; after that, new ones go live directly.</li>
-  <li><strong>Trusted:</strong> after three vouches or good references from five different people, and at least 90 days in Hours. Trusted members can vouch for people they have known for a long time.</li>
+  <li><strong>Trusted:</strong> after 3 vouches, or good references from 15 different people, and at least 90 days in Hours. Trusted members can vouch for people they have known for a long time.</li>
 </ul>
 
 <h3>What is a vouch?</h3>
@@ -123,6 +128,9 @@
 <h3>Where do I get the Hours app?</h3>
 <p>On Android, get Hours on <a href="https://play.google.com/store/apps/details?id=berlin.hours.app">Google Play</a>. On iPhone, iPad and computers, Hours works in your browser: open <a href="https://app.hours.berlin/">app.hours.berlin</a>. It is the same Hours, with the same account, wherever you sign in.</p>
 
+<h3>Which languages does Hours speak?</h3>
+<p>English, German, Arabic and Turkish. Hours follows your phone's language, and you can choose another one under <strong>Me</strong>. Under <strong>My languages</strong> you show which languages you speak, and on Discover you can find offers in your languages. All of this is in the web app now; the Android app speaks English and German until its next update.</p>
+
 <h3>How do I put Hours on my iPhone's Home Screen?</h3>
 <p>Open <strong>app.hours.berlin</strong> in Safari, tap the <strong>Share</strong> button, then <strong>Add to Home Screen</strong>. Step by step for every phone and computer: <a href="https://app.hours.berlin/install/">Install Hours</a>.</p>
 
@@ -130,7 +138,7 @@
 <p>Yes, when someone answers your offer, writes to you or confirms hours. On Android, allow notifications when the app asks. In the browser, open the <strong>Inbox</strong> and tap <strong>Turn on notifications</strong>. On iPhone this works once Hours is on your Home Screen and you open it from there (iOS 16.4 or newer).</p>
 
 <h3>I was on the old Hours website. What happens to my hours?</h3>
-<p>Welcome back! Sign up in the app with the same email address you used on the old website. Your profile, skills, offers, hours and HourDeals come with you automatically, and if you were an Hourer there, you are an Hourer here too. If you don't sign up by 30 June 2027, your old data is deleted. Questions? Write to <a href="mailto:info@hours.berlin">info@hours.berlin</a>.</p>
+<p>Welcome back! The old Hours website is closed, and Hours now lives in the app. Sign up in the app with the same email address you used on the old website. Your profile, skills, offers, hours and HourDeals come with you automatically, and if you were an Hourer there, you are an Hourer here too. If you don't sign up by 30 June 2027, your old data is deleted. Questions? Write to <a href="mailto:info@hours.berlin">info@hours.berlin</a>.</p>
 
 <h2 id="account">Your account and data</h2>
 
