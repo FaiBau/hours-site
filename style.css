@@ -152,3 +152,9 @@ html[lang="ar"] body { font-family: "Mirza", system-ui, -apple-system, "Segoe UI
 .words dd { margin: .35rem 0 0; }
 .words .say { color: var(--green); font-weight: 700; }
 @media (min-width: 40rem) { .words { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* Video series page (videos.html, 2026-12-20): one list of TikTok links per series. */
+.series { margin-top: 1.5rem; }
+.video-list { list-style: none; margin: .75rem 0 0; padding: 0; display: grid; gap: .5rem; }
+.video-list a { display: flex; align-items: center; min-height: 48px; padding: .6rem 1rem; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: var(--ink); font-weight: 600; text-decoration: none; }
+.video-list a:hover { border-color: var(--lime); text-decoration: underline; text-decoration-color: var(--lime); text-decoration-thickness: 3px; }
